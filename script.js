@@ -301,7 +301,9 @@ function trackCursoCompleto(){
 
 // Carrossel de depoimentos - duplicar cards para loop infinito
 (function(){
-  const track=document.getElementById("depoTrack");
-  if(!track)return;
-  track.innerHTML+=track.innerHTML;
+  ["depoTrack","depoTrack2"].forEach(id=>{
+    const track=document.getElementById(id);
+    if(!track)return;
+    track.innerHTML+=track.innerHTML;
+  });
 })();

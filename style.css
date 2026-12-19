@@ -272,3 +272,5 @@ footer a:hover{color:var(--green)}
 .sp-text{display:flex;flex-direction:column;gap:2px}
 .sp-stars{color:var(--green);font-size:.85rem;letter-spacing:1px;line-height:1}
 .sp-text span{font-size:.82rem;color:var(--muted);white-space:nowrap}
+
+.depo-aula{border-top:1px solid var(--line);margin-top:60px;padding-top:60px;padding-bottom:0}
