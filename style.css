@@ -8,7 +8,7 @@ html{scroll-padding-top:env(safe-area-inset-top,0px)}
 *,*::before,*::after{box-sizing:inherit}
 body{margin:0;background:var(--bg);color:var(--text);font:400 16px/1.65 Sora,system-ui,sans-serif;min-height:100vh;overflow-x:hidden;position:relative}
 body::before{content:"";position:absolute;inset:0 0 auto 0;height:720px;z-index:-1;pointer-events:none;
-  background:radial-gradient(55% 60% at 85% 0%,rgba(44,242,122,.20),transparent 70%),
+  background:radial-gradient(55% 60% at 85% 0%,rgba(168,85,247,.20),transparent 70%),
   linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px) 0 0/48px 48px,
   linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px) 0 0/48px 48px;
   -webkit-mask-image:linear-gradient(#000 30%,transparent);mask-image:linear-gradient(#000 30%,transparent)}
