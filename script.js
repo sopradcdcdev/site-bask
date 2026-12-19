@@ -298,3 +298,10 @@ function trackCursoCompleto(){
   if(typeof gtag==="undefined")return;
   gtag("event","curso_completo");
 }
+
+// Carrossel de depoimentos - duplicar cards para loop infinito
+(function(){
+  const track=document.getElementById("depoTrack");
+  if(!track)return;
+  track.innerHTML+=track.innerHTML;
+})();
