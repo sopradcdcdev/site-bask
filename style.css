@@ -1,7 +1,7 @@
 :root{
   color-scheme:dark;
-  --bg:#000;--card:#070908;--panel:#0a0f0c;--line:#1a251e;--text:#f2f7f4;--muted:#8da094;
-  --green:#2cf27a;--ink:#02140a;--r:6px;
+  --bg:#000;--card:#0d0a14;--panel:#120d1a;--line:#2a1f3d;--text:#f2f0f7;--muted:#9b8db0;
+  --green:#a855f7;--ink:#1a0a2e;--r:6px;
   box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
 }
 html{scroll-padding-top:env(safe-area-inset-top,0px)}

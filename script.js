@@ -235,7 +235,7 @@ function showCongrats(){
 }
 function confetti(){
   if(matchMedia("(prefers-reduced-motion: reduce)").matches)return;
-  const colors=["#2cf27a","#f2f7f4","#8da094","#0fb856"];
+  const colors=["#a855f7","#c084fc","#7c3aed","#d8b4fe"];
   for(let i=0;i<90;i++){
     const p=document.createElement("div");
     p.className="confetti";
@@ -268,7 +268,7 @@ function rota(){
   function size(){const d=devicePixelRatio||1;W=innerWidth;H=innerHeight;cv.width=W*d;cv.height=H*d;cx.setTransform(d,0,0,d,0,0);while(cs.length*STEP<W+STEP*2)cs.push(nc());draw()}
   const y=v=>H*.5-v*H*.8;
   function draw(){
-    cx.clearRect(0,0,W,H);cx.lineWidth=1.5;cx.strokeStyle=cx.fillStyle="#2cf27a";
+    cx.clearRect(0,0,W,H);cx.lineWidth=1.5;cx.strokeStyle=cx.fillStyle="#a855f7";
     cs.forEach((k,i)=>{
       const x=i*STEP-off,m=x+CW/2,up=k.c>=k.o;
       cx.globalAlpha=up?1:.55;
