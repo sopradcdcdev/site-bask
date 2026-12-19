@@ -245,3 +245,17 @@ footer a:hover{color:var(--green)}
 .yt-player iframe{position:absolute;top:0;left:0;width:100%;height:100%}
 .yt-player .vp-big{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);z-index:2}
 .yt-player.yt-ready .vp-big{display:none}
+
+.depo-section{padding:80px 0;border-top:1px solid var(--line)}
+.depo-title{font-size:clamp(1.8rem,4vw,2.8rem);font-weight:800;margin:16px 0 48px;letter-spacing:-.03em}
+.depo-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+@media(max-width:900px){.depo-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.depo-grid{grid-template-columns:1fr}}
+.depo-card{background:var(--card);border:1px solid var(--line);border-radius:calc(var(--r)*2);padding:24px;display:flex;flex-direction:column;gap:16px;transition:.2s}
+.depo-card:hover{border-color:var(--green);box-shadow:0 4px 24px rgba(168,85,247,.1)}
+.depo-stars{color:var(--green);font-size:1rem;letter-spacing:2px}
+.depo-card p{color:var(--muted);font-size:.95rem;line-height:1.65;flex:1;margin:0}
+.depo-autor{display:flex;align-items:center;gap:12px}
+.depo-avatar{width:40px;height:40px;border-radius:50%;background:var(--green);color:var(--ink);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.85rem;flex-shrink:0}
+.depo-autor strong{display:block;font-size:.95rem;color:var(--text)}
+.depo-autor span{font-size:.82rem;color:var(--muted)}
